@@ -1,7 +1,7 @@
 {
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   extends: [
-    'config:recommended',
+    'github>qtsone/actions//renovate/default',
     ':semanticCommits',
     // Read the `# renovate:` annotations above each ARG in docker/Dockerfile and above
     // GITLEAKS_VERSION in .github/workflows/gitleaks.yaml. Both presets also carry the
@@ -9,8 +9,6 @@
     'customManagers:dockerfileVersions',
     'customManagers:githubActionsVersions',
   ],
-
-  timezone: 'Europe/Bucharest',
 
   // `main` is unprotected and the repo has auto-merge disabled, so GitHub has nothing to gate
   // a PR on and cannot hold it open until checks finish — Renovate merges via the API itself.

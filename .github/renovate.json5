@@ -82,5 +82,19 @@
       matchUpdateTypes: ['minor', 'patch', 'pin', 'digest'],
       automerge: true,
     },
+    {
+      // GitHub refuses old runner versions, and then all self-hosted CI stops. GHCR gives no
+      // release dates, so any minimumReleaseAge holds this update forever. Without that wait,
+      // a person must review it. Keep this rule last: it overrides the rules above.
+      description: 'Runner version — open at once, alone, high priority',
+      matchPackageNames: ['ghcr.io/actions/actions-runner'],
+      groupName: null,
+      minimumReleaseAge: null,
+      schedule: ['at any time'],
+      prConcurrentLimit: 0,
+      prPriority: 10,
+      addLabels: ['priority:high'],
+      automerge: false,
+    },
   ],
 }

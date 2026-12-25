@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.4.22](https://github.com/qtsone/runner-image/compare/v1.4.21...v1.4.22) (2026-12-25)
+
+
+### Bug Fixes
+
+* **docker:** update actions-runner to 2.339.1 ([0cd5b21](https://github.com/qtsone/runner-image/commit/0cd5b21b497892d40911f44c1d2981cff1eb62b2))
+
 ## [1.4.21](https://github.com/qtsone/runner-image/compare/v1.4.20...v1.4.21) (2026-09-26)
 
 

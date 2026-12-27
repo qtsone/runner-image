@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.4.23](https://github.com/qtsone/runner-image/compare/v1.4.22...v1.4.23) (2026-12-27)
+
+
+### Bug Fixes
+
+* **docker:** update baked toolchain ([99bd68e](https://github.com/qtsone/runner-image/commit/99bd68e2a9621dd48ec19167a619bf038985aa06))
+
 ## [1.4.22](https://github.com/qtsone/runner-image/compare/v1.4.21...v1.4.22) (2026-12-25)
 
 
